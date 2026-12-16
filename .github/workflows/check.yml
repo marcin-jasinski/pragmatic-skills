@@ -14,3 +14,18 @@ jobs:
           python-version: "3.x"
       - name: Shared blocks are identical across skills
         run: python3 scripts/check-shared-blocks.py
+
+  formats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: marcin-jasinski/dark-factory
+          ref: master
+          path: .dark-factory
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Spec and plan formats match dark-factory
+        run: python3 scripts/check-formats.py .dark-factory

@@ -31,6 +31,14 @@ Read the codebase before opening your mouth. Establish:
 Check for `docs/adr/`, `CONTEXT.md`, roadmap or standards files — but treat those as
 *claims*. The code is the evidence. Where doc and code disagree, that is question one.
 
+Also find what was **decided by an agent**: items marked *decided by agent* in a
+brief, spec, plan or decision record, and any decisions an autonomous build made —
+for the dark factory, the `decisions/` records in its run directories (default
+`docs/factory/<run>/decisions/`) and ADRs that name a factory run as the decider.
+Decisions with `method: judge` (no majority, one agent chose) go to the front of the
+queue. Each one is a topic: ask the user to defend it like any other. If they can't,
+the verdict is **Unowned**.
+
 Then output a **short** map of what you found (10–20 lines, file paths as anchors) so
 the user knows you have actually read it. No praise, no summary of the obvious.
 

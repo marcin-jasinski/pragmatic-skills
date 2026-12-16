@@ -243,8 +243,11 @@ A tripwire that lives only in this document never fires. Once I've approved the
 record, offer to turn each tripwire into a tracked item, using whatever this
 repo already uses: an issue, if there's a tracker you can reach (e.g. `gh`); a
 draft alert rule next to the existing ones, if monitoring is kept as code.
-Offer, don't do it, and file nothing I haven't seen. If neither exists, list
-the tripwires as a checklist at the top of the record so they're the first
+If an implementation plan exists (for instance one from `write-plan`), also
+offer to add each tripwire as a task in the plan's operations unit — the alert,
+the threshold, the owner's runbook — so it gets built rather than remembered.
+Offer, don't do it, and file nothing I haven't seen. If none of these exists,
+list the tripwires as a checklist at the top of the record so they're the first
 thing anyone reads.
 
 ## Tone

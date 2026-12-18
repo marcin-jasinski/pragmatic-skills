@@ -1,6 +1,6 @@
 ---
 name: write-plan
-description: Cuts an agreed specification into an ordered implementation plan — a walking-skeleton unit first, then vertical, risk-first units, each with traceable tasks, the scenarios and quality checks that must pass after it, the human-only prerequisites it needs, and an observable definition of done — in the dark-factory-plan/1 format that the dark-factory plugin executes one unit per run. The user proposes the slicing; the agent critiques it and checks coverage. Use after write-spec, or whenever the user has a spec and needs a build plan — triggers include "/write-plan", "plan the implementation", "break the spec into phases / milestones", "make a roadmap for building this", "prepare this for the dark factory". Not for planning a single ticket, or when there is no spec or brief to plan from.
+description: Cuts an agreed specification into an ordered implementation plan — a walking-skeleton unit first, then vertical, risk-first units, each with traceable tasks, the scenarios and quality checks that must pass after it, the human-only prerequisites it needs, and an observable definition of done — in the pragmatic-plan/1 format that the dark-factory plugin executes one unit per run. The user proposes the slicing; the agent critiques it and checks coverage. Use after write-spec, or whenever the user has a spec and needs a build plan — triggers include "/write-plan", "plan the implementation", "break the spec into phases / milestones", "make a roadmap for building this", "prepare this for the dark factory". Not for planning a single ticket, or when there is no spec or brief to plan from.
 ---
 
 # Write the Plan
@@ -37,7 +37,7 @@ nothing cites is a question; a spec criterion no task covers is a gap.
 before asking. If code already exists, read what's already built.
 
 The output follows `plan-format.md` in this skill's directory (format
-`dark-factory-plan/1`). Read it before you write anything: the dark factory parses it.
+`pragmatic-plan/1`). Read it before you write anything.
 
 ## Phase 1 — The walking skeleton
 

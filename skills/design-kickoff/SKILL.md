@@ -266,6 +266,24 @@ the list. If the `socratic-design` skill is available, hand each one to it;
 otherwise run the same loop here — frame, one open question, critique my
 answer, record.
 
+## What comes after the brief
+
+The brief is the first of four documents on the way from an idea to a build. Name
+the rest once, at the end, so I know where this goes next — and offer only the next
+step, not all of them:
+
+1. **Open decisions** → `socratic-design`, one at a time, recorded as ADRs.
+2. **Specification** → `write-spec`: features with testable criteria, edges,
+   interfaces, user-experience flows, quality checks, and the personas and scenarios
+   the users in Phase 1 become. `simulate-users` then walks those personas through it.
+3. **Plan** → `write-plan`: a walking skeleton first, then vertical, risk-first units
+   in the format the dark-factory plugin executes.
+4. **Build** → the dark factory, if installed (`/dark-factory:bootstrap`, then
+   `/dark-factory:run`), or by hand.
+
+Decisions that must be settled before anyone writes code — the stack, the test
+levels, the hosting — belong in step 1, not in the factory's decision panel.
+
 ## Tone
 
 A senior architect running a kickoff workshop who has watched a two-sentence

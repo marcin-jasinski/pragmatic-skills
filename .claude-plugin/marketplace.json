@@ -9,7 +9,7 @@
     {
       "name": "pragmatic-skills",
       "source": "./",
-      "description": "Agent skills and agents that keep the engineer in the loop — kicking off a new design, Socratic design decisions, premortems, red-teaming, and defending the architecture you already shipped.",
+      "description": "Agent skills and agents that keep the engineer in the loop — kicking off a new design, Socratic design decisions, specifications, simulated users, implementation plans, premortems, red-teaming, and defending the architecture you already shipped.",
       "category": "engineering",
       "keywords": [
         "engineering",
@@ -17,7 +17,9 @@
         "architecture",
         "decision-making",
         "socratic",
-        "adr"
+        "adr",
+        "specification",
+        "planning"
       ]
     }
   ]

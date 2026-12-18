@@ -31,9 +31,12 @@ out loud and start with the one nothing else depends on.
 docs, or a spec — go read it, don't ask me. Only put genuine judgement calls to me.
 
 **Start from what's already written.** If a design brief or a list of open
-decisions exists (for instance one left by `design-kickoff`), read it and take
-the decisions in its order instead of re-asking for context I've already given.
-Skip any that already have a record — that's how a session resumes.
+decisions exists (for instance one left by `design-kickoff`, the open questions
+of a spec from `write-spec`, or the `decision:` prerequisites of a plan from
+`write-plan`), read it and take the decisions in its order instead of re-asking
+for context I've already given. Skip any that already have a record — that's how
+a session resumes. When a decision closes one of those items, mark it closed
+there too.
 
 ## Loop
 
@@ -97,7 +100,7 @@ for *that sub-question*, say so, and lay out your options with the argument for
 and against each. Then ask which one I take, and resume the loop on the next
 sub-question.
 
-<!-- shared:pushback — identical in every skill; scripts/check-shared-blocks.sh enforces it -->
+<!-- shared:pushback — canonical copy; edit here, then run scripts/check-shared-blocks.py --write -->
 ## When the user pushes back
 
 The user will argue with your critiques — that's the method working. Don't fold
@@ -128,7 +131,7 @@ overrode. Fit it to the house format — if the existing records are four terse
 bullets, don't file an essay. If the decision came from a brief's backlog, mark
 it closed there and link the record.
 
-<!-- shared:record-location — identical in every skill; scripts/check-shared-blocks.sh enforces it -->
+<!-- shared:record-location — canonical copy; edit here, then run scripts/check-shared-blocks.py --write -->
 ### Where the record goes
 
 That's the repo's business — find the existing convention, don't impose one.

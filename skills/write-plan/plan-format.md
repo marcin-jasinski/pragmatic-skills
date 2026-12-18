@@ -1,17 +1,17 @@
-# Plan format — `dark-factory-plan/1`
+# Plan format — `pragmatic-plan/1`
 
-The shape of the implementation plan that `write-plan` produces and the dark-factory
-plugin executes, one unit per factory run. A copy of this file ships with dark-factory
-(`skills/orchestrator/templates/plan-format.md`), and dark-factory's
-`check-plan.mjs` validates a plan against it. The two copies must stay identical —
-bump the version in both when the shape changes.
+The shape of the implementation plan that `write-plan` produces. A person can follow
+it unit by unit; a build tool can execute it one unit per run. It states explicitly what
+such a tool would otherwise have to guess — unit kinds, dependencies, human-only
+prerequisites, the scenarios and checks per unit, an observable done condition. Bump the
+version when the shape changes.
 
 Default path: `docs/plan.md` (the factory config's `plan:` names the real one).
 
 ```markdown
 ---
-format: dark-factory-plan/1
-spec: docs/spec/README.md        # dark-factory-spec/1
+format: pragmatic-plan/1
+spec: docs/spec/README.md        # pragmatic-spec/1
 brief: docs/design/brief.md
 adr_dir: docs/adr
 unit_kind: phase                 # phase | milestone | epic — the word used in unit headings

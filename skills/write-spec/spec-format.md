@@ -1,9 +1,8 @@
-# Spec format — `dark-factory-spec/1`
+# Spec format — `pragmatic-spec/1`
 
 The shape of the specification that `write-spec` produces and that `write-plan`,
-`simulate-users` and the dark-factory plugin read. A copy of this file ships with
-dark-factory (`skills/orchestrator/templates/spec-format.md`); the two must stay
-identical — bump the version in both when the shape changes.
+`simulate-users` read, and that a build tool may read too. Bump the version when the
+shape changes.
 
 Paths below are the defaults. A repo that already keeps specs elsewhere keeps them
 there; the plan's front matter (`spec:`) and the factory config
@@ -20,7 +19,7 @@ docs/spec/
 
 ```markdown
 ---
-format: dark-factory-spec/1
+format: pragmatic-spec/1
 brief: docs/design/brief.md      # the design brief this spec elaborates
 status: draft | agreed
 last_phase: <the last completed write-spec phase>

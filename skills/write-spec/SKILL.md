@@ -42,7 +42,7 @@ brief was wrong, say so and offer to go back to it; don't quietly diverge.
 and tests will cite them.
 
 The output follows `spec-format.md` in this skill's directory (format
-`dark-factory-spec/1`). Read it before you write anything.
+`pragmatic-spec/1`). Read it before you write anything.
 
 ## Phase 0 — Read and set depth
 
